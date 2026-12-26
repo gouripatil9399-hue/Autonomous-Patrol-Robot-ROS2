@@ -1,0 +1,12 @@
+amcl:
+ros_parameters:
+use_sim_time: true
+bt_navigator:
+ros_parameter:
+use_sim_time: true
+controller_server:
+ros_parameters:
+use_sim_time: true
+planner_server:
+ros_parameters:
+use_sim_time: true
