@@ -16,7 +16,7 @@ with:
 required-ros-distributions: jazzy
 name: Install dependencies
 run:
-sudo apt update
+sudo apt-get update
 sudo apt install -y python3-colcon-common-extension
 rosdep install--from-paths scr--ignore-src -r -y
 name:Build workspace 
