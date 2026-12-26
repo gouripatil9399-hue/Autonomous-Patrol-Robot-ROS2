@@ -9,7 +9,7 @@ build:
 runs-on: ubuntu-latest
 steps:
 name: Checkout repository
-uses:actions/checkout@v4
+uses: actions/checkout@v4
 name: Install ROS 2 Jazzy
 uses: ros-tooling/setup-ros@v0.7
 with:
