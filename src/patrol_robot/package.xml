@@ -13,6 +13,9 @@
   <exec_depend>nav2_simple_commander</exec_depend>
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>TurtleBot3_gazebo</exec_depend>
+  <exec_depend>nav2_bring up</exec_depend>
 
   <export>
     <build_type>ament_python</build_type>
