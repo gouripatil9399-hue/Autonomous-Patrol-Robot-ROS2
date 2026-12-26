@@ -17,7 +17,7 @@ setup(
   ],
   install_requires=['setuptools'],
   zip_safe=Ture,
-  maintainer='Gouri',
+  maintainer='Robot Developer',
   maintainer_email='gouripatil9399@gmail.com',
   discription='Autonomous Patrol Robot using RSO 2 Jazzy',
   lincense='Apache-2.0',
