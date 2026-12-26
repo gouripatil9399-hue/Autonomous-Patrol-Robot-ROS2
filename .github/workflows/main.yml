@@ -17,7 +17,7 @@ required-ros-distributions: jazzy
 name: Install dependencies
 run:
 sudo apt-get update
-sudo apt install -y python3-colcon-common-extension python3-rosdep
+sudo apt install -y python3-colcon-common-extensions
 sudo rosdep init|| true
 rosdep update 
 rosdep install--from-paths scr--ignore-src -r -y
