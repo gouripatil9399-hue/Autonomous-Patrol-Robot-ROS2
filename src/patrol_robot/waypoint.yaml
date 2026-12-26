@@ -1,0 +1,20 @@
+waypoints:
+-name:point_1
+x: 0.0
+y: 0.0
+yaw: 0.0
+
+-name:point_2
+x: 2.0
+y: 0.0
+yaw: 1.57
+
+-name:point_3
+x: 2.0
+y: 2.0
+yaw: 3.14
+
+-name:point_4
+x: 0.0
+y: 2.0
+yaw: -1.57
